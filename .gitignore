@@ -1,0 +1,68 @@
+# Gitignore for Room Rental Management System
+
+# ============================================
+# Backend (Spring Boot / Maven)
+# ============================================
+Backend/target/
+Backend/.mvn/
+Backend/mvnw
+Backend/mvnw.cmd
+
+# IDE
+Backend/.idea/
+Backend/*.iml
+Backend/.vscode/
+Backend/.settings/
+Backend/.classpath
+Backend/.project
+
+# Logs
+Backend/logs/
+Backend/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ============================================
+# Frontend (React / Vite / Node)
+# ============================================
+Frontend/node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
+Frontend/.vite/
+
+# IDE
+Frontend/.idea/
+Frontend/.vscode/
+Frontend/*.swp
+Frontend/*.swo
+
+# Logs
+Frontend/npm-debug.log*
+Frontend/yarn-debug.log*
+Frontend/yarn-error.log*
+Frontend/pnpm-debug.log*
+Frontend/lerna-debug.log*
+
+# Environment
+Frontend/.env
+Frontend/.env.local
+Frontend/.env.production
+
+# Testing
+Frontend/coverage/
+
+# ============================================
+# Database
+# ============================================
+*.sql.backup
+*.sql.bak
+
+# ============================================
+# General
+# ============================================
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
